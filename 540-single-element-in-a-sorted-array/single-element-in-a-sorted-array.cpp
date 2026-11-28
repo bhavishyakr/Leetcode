@@ -8,6 +8,6 @@ public:
             if(nums[mid] == nums[mid+1]) st = mid + 2;
             else end = mid;
         }
-        return nums[end];        
+        return nums[st];        
     }
 };
