@@ -16,9 +16,6 @@ public:
         }else mini = mid + 1;
     }
     return ans;
-    
-
-   return 0;
     }
     int possible(int k , int m , int ans , vector<int>& nums){
     int bouquets = 0 , count = 0;
