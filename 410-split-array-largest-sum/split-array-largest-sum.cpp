@@ -21,7 +21,6 @@ public:
     bool possible(int ans , int k, vector<int>& nums){
         int sum = 0 , count = 1 ;
         for(int i = 0 ; i < nums.size() ; i++){
-            cout<<nums[i];
             if(nums[i] > ans) return false;
             sum += nums[i];
             if(sum > ans){
@@ -30,6 +29,6 @@ public:
             }
         }
         if(count <= k) return true;
-        else return false;
+        return false;
     }
 };
