@@ -6,8 +6,6 @@ public:
             sum += el;
             max_sum = max(sum , max_sum);
         }
-        // if(nums.size() == k) return max_sum;
-        // cout<<max_sum;
         int low = 0 , high = max_sum ;
         while(low <= high){
             int mid = low + (high - low) / 2;
