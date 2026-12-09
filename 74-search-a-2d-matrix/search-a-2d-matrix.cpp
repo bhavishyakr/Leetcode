@@ -14,7 +14,7 @@ public:
                 return false;
             }
             else if(matrix[mid_r][end_c] < target) st_r = mid_r + 1;
-            else if (matrix[mid_r][end_c] > target) end_r = mid_r;
+            else if(matrix[mid_r][end_c] > target) end_r = mid_r;
             else if(matrix[mid_r][end_c] == target) return true;
         }
         return false;
