@@ -6,7 +6,6 @@ public:
         while(low <= high){
             int mid = low + (high - low) / 2;
             int peak_row = maxElem(mat , rows , cols , mid);
-            // mat[peak_row] 
             int left = (mid - 1) >= 0 ? mat[peak_row][mid - 1] : -1;
             int right = (mid + 1) <= cols ? mat[peak_row][mid + 1] : -1;
             if(mat[peak_row][mid] > left && mat[peak_row][mid] > right) return {peak_row , mid};
